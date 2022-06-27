@@ -1,26 +1,27 @@
 # Welcome to the sslv_web_scraper wiki!
 
 
-[2. Features](http://0.0.0.0:3000/guide/installation.html).  
-[2.1. scrape](http://0.0.0.0:3000/cli/index.html).  
-[2.2. clean data](http://0.0.0.0:3000/cli/index.html).  
-[2.3. create pdf](http://0.0.0.0:3000/cli/index.html).  
-[2.4. send email pdf/body](http://0.0.0.0:3000/cli/index.html).  
-[2.5. insert daily data to DB](http://0.0.0.0:3000/cli/index.html).  
+[2. Implemented Features](https://github.com/vfedotovs/sslv_web_scraper/wiki/Features).  
+>2.1. scrape  
+2.2. clean data  
+2.3. create pdf  
+2.4. send email pdf/body  
+2.5. insert daily data to DB
 
 
 [3. Architecture](http://0.0.0.0:3000/guide/installation.html).  
-[3.1. scraper](http://0.0.0.0:3000/cli/index.html).  
-[3.2. data cleaner](http://0.0.0.0:3000/cli/index.html).  
-[3.3. email sender](http://0.0.0.0:3000/cli/index.html).  
-[3.4. db interface](http://0.0.0.0:3000/cli/index.html).  
-[3.5. multi dockers](http://0.0.0.0:3000/cli/index.html).  
+>3.1. scraper
+3.2. data cleaner
+3.3. email sender  
+3.4. db interface  
+3.5. multi dockers  
 
 
-[4. Project Future](http://0.0.0.0:3000/guide/installation.html).  
-[4.1. website streamlit](http://0.0.0.0:3000/cli/index.html).  
-[4.2. tests](http://0.0.0.0:3000/cli/index.html).  
-[4.3. fully automated CICD](http://0.0.0.0:3000/cli/index.html).  
+[4. Upcoming functionality](http://0.0.0.0:3000/guide/installation.html).  
+>4.1. website streamlit  
+4.2. code tests   
+4.3. Improved makefile functionality (test, run locally, build docker, push docker, deploy to cloud, clean).  
+4.4. fully automated CICD.  
 
 
 [5. Tests](http://0.0.0.0:3000/guide/reading.html).  
