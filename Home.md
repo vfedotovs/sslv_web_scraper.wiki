@@ -10,11 +10,11 @@
 
 
 [3. Architecture](http://0.0.0.0:3000/guide/installation.html).  
->3.1. scraper
-3.2. data cleaner
-3.3. email sender  
-3.4. db interface  
-3.5. multi dockers  
+>3.1. scraper.  
+3.2. data cleaner.  
+3.3. email sender.  
+3.4. db interface.  
+3.5. multi dockers.  
 
 
 [4. Upcoming functionality](http://0.0.0.0:3000/guide/installation.html).  
