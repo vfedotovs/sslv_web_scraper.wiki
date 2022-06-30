@@ -24,10 +24,12 @@
 4.4. fully automated CICD.  
 
 
-5. Tests.  
+[5. Tests.].  
+>5.1 pytests code coverage status.  
+5.2 pytest results for each module.  
+ 
 
-
-[6. CICD](http://0.0.0.0:3000/guide/creating.html).  
+[6. CICD](https://github.com/vfedotovs/sslv_web_scraper/wiki/CICD).  
 >6.1. Stage:run pytests OK.   
 6.2. Stage:build docker and push OK.    
 6.3. Stage:manual deploy to EC2 OK.  
