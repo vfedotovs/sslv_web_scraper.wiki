@@ -24,7 +24,7 @@
 4.4. fully automated CICD.  
 
 
-[5. Tests.].  
+[5. Tests.](https://github.com/vfedotovs/sslv_web_scraper/wiki/Tests).  
 >5.1 pytests code coverage status.  
 5.2 pytest results for each module.  
  
