@@ -28,7 +28,7 @@
 
 
 [6. CICD](http://0.0.0.0:3000/guide/creating.html).  
->6.1. Stage:run pytests OK 
-6.2. Stage:build docker and push OK  
-6.3. Stage:manual deploy to EC2 OK 
+>6.1. Stage:run pytests OK.   
+6.2. Stage:build docker and push OK.    
+6.3. Stage:manual deploy to EC2 OK.  
 6.4. Stage:deploy local.  
